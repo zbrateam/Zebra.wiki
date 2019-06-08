@@ -55,7 +55,7 @@ Zebra sends the `Accept-Language:<Device Language>` when requesting the depictio
 
 Zebra also sends `Payment-Provider: API`, this can be used to determine that Zebra supports the modern payment API. If you would like to change the Depiction to hide redundant sale information, you can check for this.
 
-# Dark 
+# Dark Mode
 
 When the user chooses the darkmode, Zebra will post the header `Dark:TRUE`. If you would like your repo to provide a darkmode with colors that match, Zebra uses White text with a darker background with the hex `#161616` and links being `#ff9400`
 
