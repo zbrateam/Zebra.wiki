@@ -62,3 +62,7 @@ When the user chooses the darkmode, Zebra will post the header `Dark:TRUE`. If y
 If the user has selected the oled darkmode in settings, Zebra will also post the header `Oled:TRUE`.
 
 For static sites (For example Github Pages) Zebra changes its user agent by adding the word "Dark" for darkmode, "Oled" for Oled darkmode and "Light" for normal light mode.
+
+# Link Tint Color
+
+If you so choose, you can implement colors that match Zebra's button and link tint color. This color is posted by the http header `Tint-Color:<hex>`. As an example, Zebra may post the header `Tint-Color:#6680FA`.
