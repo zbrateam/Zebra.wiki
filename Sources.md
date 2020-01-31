@@ -1,0 +1,1 @@
+Condense all source information
