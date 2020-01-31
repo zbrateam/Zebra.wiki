@@ -34,9 +34,7 @@ If you so choose, you can implement colors that match Zebra's button and link ti
 *Example: Tint-Color: #6680FA*
 
 # Featured Packages
-Zebra supports displaying featuring packages from your repository as shown below.
-
-<img align="right" src="https://imgur.com/nHwDIN6.png" width="250">
+Zebra supports displaying featuring packages from your repository as shown below. Depending on the user's preferences, the packages that are provided in the featured banner may be re-used on Zebra's homepage.
 
 Your repository must have a file called `sileo-featured.json` in its root directory in order for the featured banner to be displayed within Zebra (for example, `https://repo.chariz.com/sileo-featured.json`).
 
