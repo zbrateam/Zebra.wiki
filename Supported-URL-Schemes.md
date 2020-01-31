@@ -7,4 +7,4 @@ The following URL schemes are supported by Zebra:
   - `zbra://packages/packageID?source=sourceURL`: Opens Zebra, adds a source URL if not already added, then navigates to the packageID specified from that sourceURL.
 - `zbra://search`: Opens the Search tab of Zebra.
 
-As of Zebra 1.1, Zebra will not support the `cydia://` URL scheme or the `sileo://` authentication callback scheme.
+As of 1.1, Zebra will not support the `cydia://` URL scheme or the `sileo://` authentication callback scheme.
