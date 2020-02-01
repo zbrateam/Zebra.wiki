@@ -1,4 +1,4 @@
-Zebra supports a variety of customization options for reposotories to display to users
+Zebra supports a variety of customization options for reposotories to display to users.
 
 # Custom Section Icons
 As of version 1.0.1, Zebra supports custom section icons that can be installed through a package for a Repository to display custom icons for custom sections. They work in a very similar way to Cydia's section icons.
