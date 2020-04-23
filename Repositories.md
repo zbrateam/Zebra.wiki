@@ -27,6 +27,8 @@ If the user has selected the oled darkmode in settings, Zebra will also post the
 
 For static sites (For example Github Pages) Zebra changes its user agent by adding the word "Dark" for darkmode, "Oled" for Oled darkmode and "Light" for normal light mode.
 
+In Zebra 1.1, this feature will change for clarity in future versions. Instead of posting a `DARK` header, Zebra now posts a `Theme` Header which can currently be `Light`, `Dark`, or `Pure-Black`. The user's theme can also be found in the user agent.
+
 ### `Tint-Color`
 
 If you so choose, you can implement colors that match Zebra's button and link tint color. This color is posted by the http header Tint-Color:<hex>. As an example, Zebra may post the header
