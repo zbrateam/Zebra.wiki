@@ -129,7 +129,7 @@ Zebra fully supports purchasing packages through the Modern Payment API.
 
 In order to be able to purchase or view owned packages, you must login to the repository. The login button will appear on the top right of the repository's section list.
 
-![Source Account Banner](SourceBanner.png | width=250)
+![Source Account Banner](https://raw.githubusercontent.com/wiki/wstyres/Zebra/SourceBanner.png | width=250)
 
 #### Purchases
 After you have logged into the repository, the login button will change to "Purchased". When selected you will be brought to a window listing all your purchases for that repository.
