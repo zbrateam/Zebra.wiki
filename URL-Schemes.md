@@ -1,10 +1,12 @@
 The following URL schemes are supported by Zebra:
-- `zbra://home`: Opens the Home page of Zebra.
-- `zbra://sources`: Opens the Sources tab of Zebra. 
-  - Adding a repo using this key can be done by doing `zbra://sources/add/<repo url>`.  Example: `zbra://sources/add/https://repo.midnightchips.me`
-- `zbra://packages`: Opens the Packages tab of Zebra.
-  - Viewing a specific package can be done by appending the package ID `zbra://packages/<package ID>`.  Example: `zbra://packages/me.midnightchips.snapback`. If the user does not have the repo containing the package, the packages tab will be displayed instead.
-  - `zbra://packages/packageID?source=sourceURL`: Opens Zebra, adds a source URL if not already added, then navigates to the packageID specified from that sourceURL.
+- `zbra://home`: Opens the Home page of Zebra
+- `zbra://sources`: Opens the Sources tab of Zebra
+  - `zbra://sources/add/<sourceURL>`: Opens Zebra and prompts the user if they would like to add the source specified from the sourceURL
+    - Example: `zbra://sources/add/https://repo.chariz.com/`
+- `zbra://packages`: Opens the Packages tab of Zebra
+  - `zbra://packages/<package ID>`: Opens Zebra and displays the depiction of the specified package if it is able to be located. The Packages tab will be displayed if Zebra cannot locate the package
+    - Example: `zbra://packages/xyz.willy.zebra`
+  - `zbra://packages/<packageID>?source=<sourceURL>`: Opens Zebra, adds a source URL if not already added, then navigates to the packageID specified from the sourceURL
+    - Example: `zbra://packages/xyz.willy.zebra?source=https://getzbra.com/beta/`
 - `zbra://search`: Opens the Search tab of Zebra.
-
-As of 1.1, Zebra will not support the `cydia://` URL scheme or the `sileo://` authentication callback scheme.
+  - `zbra://search/<search term>`: Opens the Search tab of Zebra and searches the database for a package name matching the string provided
