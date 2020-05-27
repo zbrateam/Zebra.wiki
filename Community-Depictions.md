@@ -1,4 +1,4 @@
-** THIS PAGE IS SUBJECT TO CHANGE AS THE DEPICTION FORMAT EVOLVES. SOME STANDARDS COULD CHANGE IN FUTURE VERSIONS OF ZEBRA. ** 
+**THIS PAGE IS SUBJECT TO CHANGE AS THE DEPICTION FORMAT EVOLVES. SOME STANDARDS COULD CHANGE IN FUTURE VERSIONS OF ZEBRA.** 
 
 Zebra 1.2 introduces a new format for rendering depictions outside of a web environment. This isn't targeted at major repositories that depend on ad revenue to survive and we are not trying to eliminate web depictions in favor of a new format. This is more targeted at smaller developers who would like to improve their depictions but don't want to fiddle around with HTML/CSS and hosting.
 
