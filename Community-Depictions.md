@@ -6,7 +6,7 @@ Here is the basic format on how Zebra will choose which depiction to render
 - If you have a `Depiction:` tag in your control file *at all* Zebra will prefer loading the web depiction as opposed to a native one so that no advertisement revenue or analytics are lost.
   - If you want to add Zebra's native depiction format in addition to maintaining web depiction format for other package managers, you can add the `Prefer-Native: Yes` tag to your control file and Zebra will choose to use the native depiction instead.
 - For the time being, the `SileoDepiction` format will not be converted but that could change in the future.
-  - Ad revenue is our major concern with Sileo Depictions and unless a better solution is found, Sileo Depictions with ad views will not be rendered and will default back to the web depiciton
+  - Ad revenue is our major concern with Sileo Depictions and unless a better solution is found, Sileo Depictions with ad views will not be rendered and will default back to the web depiction.
 - If the package does *not* include a `Depiction` tag or `Prefer-Native` is set to `Yes` then the native depiction will be rendered.
 
 ### Features
@@ -43,7 +43,7 @@ The first line of your description will be used as a "Tagline" and displayed und
 
 The rest of the multi-line description will be used as the description of the package. Descriptions can now display markdown elements such as bold, italics, lists, etc. The only main thing to note about these multi line descriptions is that a single period `.` on a line of its own indicates that a newline should be placed there because empty lines are not allowed in debian control files.
 
-Cydia also has support for multi-line descriptions so infomration will be preserved between the two package managers.
+Cydia also has support for multi-line descriptions so information will be preserved between the two package managers.
 
 #### Changelog
 
