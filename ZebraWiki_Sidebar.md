@@ -1,5 +1,4 @@
 * **[Home](https://github.com/wstyres/Zebra/wiki)**
-* **[Native Depictions](https://github.com/wstyres/Zebra/wiki/Native-Depictions)**
 * **[Repositories](https://github.com/wstyres/Zebra/wiki/Repositories)**
   * [Custom Section Icons](https://github.com/wstyres/Zebra/wiki/Repositories#custom-section-icons)
   * [Depictions](https://github.com/wstyres/Zebra/wiki/Repositories#depictions)
